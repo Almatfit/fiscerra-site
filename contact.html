@@ -48,8 +48,8 @@
   <div class="container contact-grid">
     <div class="card">
       <h2 style="font-size:1.7rem">Request a quote</h2>
-      <!-- Connect this form to a service before launch (see README.md). Until then it shows a notice. -->
-      <form id="contact-form" action="#" method="POST">
+      <!-- Sends to /api/quote (Vercel function), which adds the lead to GoHighLevel. -->
+      <form id="contact-form" action="/api/quote" method="POST">
         <div class="form-row">
           <div class="field">
             <label for="name">Name</label>

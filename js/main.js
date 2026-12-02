@@ -13,15 +13,50 @@ document.querySelectorAll('[data-year]').forEach(el => {
   el.textContent = new Date().getFullYear();
 });
 
-// Contact form: until a form service is connected (see README),
-// show a friendly message instead of submitting nowhere.
+// Contact form: sends to /api/quote, which adds the lead to GoHighLevel.
 const form = document.querySelector('#contact-form');
-if (form && form.getAttribute('action') === '#') {
-  form.addEventListener('submit', e => {
+if (form) {
+  const status = form.querySelector('.form-status');
+  const btn = form.querySelector('button[type="submit"]');
+  const say = (msg, isError) => {
+    status.textContent = msg;
+    status.classList.toggle('is-error', !!isError);
+  };
+  const FAIL = 'Sorry, that didn\'t go through. Please email admin@fiscerra.com or call (206) 606-3011.';
+  const OK = 'Thanks! Your request is in. I\'ll get back to you within a few minutes during business hours.';
+
+  // Result of a no-JavaScript submit (the server redirects back here)
+  const q = new URLSearchParams(location.search);
+  if (q.has('sent')) say(OK);
+  if (q.has('error')) say(FAIL, true);
+
+  form.addEventListener('submit', async e => {
     e.preventDefault();
-    const status = form.querySelector('.form-status');
-    if (status) {
-      status.textContent = 'Thanks! This form is not connected yet. Please email us directly for now.';
+    if (!form.reportValidity()) return;
+    btn.disabled = true;
+    const label = btn.textContent;
+    btn.textContent = 'Sending…';
+    say('');
+    try {
+      const res = await fetch(form.action, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify(Object.fromEntries(new FormData(form))),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (res.ok && data.ok) {
+        form.reset();
+        say(OK);
+      } else if (res.status === 400) {
+        say(data.message || 'Please check the form and try again.', true);
+      } else {
+        say(FAIL, true);
+      }
+    } catch {
+      say(FAIL, true);
+    } finally {
+      btn.disabled = false;
+      btn.textContent = label;
     }
   });
 }

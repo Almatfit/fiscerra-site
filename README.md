@@ -34,7 +34,7 @@ Anything you still need to fill in shows on the page with a **tan highlight and 
 
 **Contact**
 - Booking link is set: every "Book a free call" button opens your booking page.
-- **Contact form:** it doesn't send anywhere yet. To connect it, make a free form at Formspree (or a similar service) and put the URL it gives you in `action="..."` in place of `action="#"`. The hidden `_gotcha` field already catches spam bots for Formspree.
+- **Contact form:** it sends to `api/quote.js`, a small Vercel function that creates or updates the contact in the Fiscerra GoHighLevel sub-account, adds a note with the answers, and tags it `website quote`. It needs `GHL_TOKEN` (a Private Integration token with View/Edit Contacts) and `GHL_LOCATION_ID` set in Vercel under Settings > Environment Variables. In GHL, a workflow with the trigger "Contact Tag added: website quote" sends the notifications and auto-reply.
 
 ## Blog
 There are three starter posts in `blog/`. Read them over and change anything you'd say differently. They're general, but the Washington tax post should still be checked against the Department of Revenue before you publish.

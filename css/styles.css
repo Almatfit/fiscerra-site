@@ -370,6 +370,8 @@ section { padding: 88px 0; }
 .field textarea:focus { outline: none; border-color: var(--forest); box-shadow: 0 0 0 3px rgba(31,77,63,.15); }
 .form-note { font-size: .9rem; color: var(--ink-soft); margin-top: 12px; }
 .form-status { margin-top: 14px; font-weight: 600; color: var(--forest); }
+.form-status.is-error { color: #b42318; }
+button[disabled] { opacity: .7; cursor: wait; }
 
 .contact-list { list-style: none; padding: 0; margin: 0; }
 .contact-list li { display: flex; gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--line); }
