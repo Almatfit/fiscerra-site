@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Fiscerra Bookkeeping</title>
+<meta name="description" content="Book a free discovery call with Fiscerra, bookkeeping for small businesses in Washington state.">
+<meta property="og:title" content="Contact | Fiscerra Bookkeeping">
+<meta property="og:description" content="Book a free discovery call with Fiscerra, bookkeeping for small businesses in Washington state.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="images/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="theme-color" content="#1f4d3f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="container nav" aria-label="Main">
+    <a class="brand" href="index.html" aria-label="Fiscerra home"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#1f4d3f"/><rect x="18" y="16" width="28" height="6" rx="3" fill="#faf8f3"/><rect x="18" y="29" width="20" height="6" rx="3" fill="#faf8f3"/><rect x="18" y="16" width="6" height="32" rx="3" fill="#faf8f3"/><circle cx="44" cy="45" r="4.5" fill="#b8863b"/></svg><span class="brand-name">Fiscerra</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="about.html">About</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html" aria-current="page">Contact</a></li>
+      <li><a class="btn btn-primary" href="https://api.leadconnectorhq.com/widget/booking/EI5MLD4AXqZCU7HxIXgl" data-booking>Book a free call</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="main">
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow">Contact</span>
+    <h1>Let's talk about your books</h1>
+    <p class="lead">Book a free 30-minute discovery call or send a message. We'll get back to you within a few minutes.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container contact-grid">
+    <div class="card">
+      <h2 style="font-size:1.7rem">Request a quote</h2>
+      <!-- Connect this form to a service before launch (see README.md). Until then it shows a notice. -->
+      <form id="contact-form" action="#" method="POST">
+        <div class="form-row">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="business">Business name</label>
+            <input id="business" name="business" type="text" autocomplete="organization">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="phone">Phone (optional)</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="revenue">Annual revenue</label>
+            <select id="revenue" name="revenue">
+              <option>Just getting started</option>
+              <option>Under $500k</option>
+              <option>$500k to $1M</option>
+              <option>$1M to $2M</option>
+              <option>Over $2M</option>
+              <option>Prefer not to say</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="software">Current bookkeeping software</label>
+            <select id="software" name="software">
+              <option>QuickBooks Online</option>
+              <option>Xero</option>
+              <option>Spreadsheets</option>
+              <option>Nothing yet</option>
+              <option>Other / not sure</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="service">What can we help with?</label>
+          <select id="service" name="service">
+            <option>Monthly bookkeeping</option>
+            <option>Catch-up &amp; cleanup</option>
+            <option>Cleanup, then monthly</option>
+            <option>Invoicing &amp; bill pay</option>
+            <option>Software setup</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+        <div class="hp" aria-hidden="true"><label>Leave this empty <input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+        <div class="field">
+          <label for="message">Tell us a little about your business</label>
+          <textarea id="message" name="message" placeholder="What you do, roughly how many transactions a month, and what software you use today."></textarea>
+        </div>
+        <button class="btn btn-primary" type="submit">Send quote request</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+        <p class="form-note">We never share your information. Please don't send account numbers or passwords through this form.</p>
+      </form>
+    </div>
+
+    <aside class="qb-access">
+      <div class="card">
+        <span class="eyebrow">Already a client?</span>
+        <h2 style="font-size:1.4rem">Give me access to QuickBooks</h2>
+        <p class="fine-print">Invite me as your accountant so I can work in your books. You never have to share your password, and you can remove my access at any time.</p>
+        <ol class="qb-steps">
+          <li>Sign in to QuickBooks Online.</li>
+          <li>Click the <strong>gear icon</strong> (Settings), then <strong>Manage users</strong>.</li>
+          <li>Open the <strong>Accountants</strong> tab.</li>
+          <li>Enter my email below and click <strong>Invite</strong>.</li>
+        </ol>
+        <div class="copy-row">
+          <code id="qb-email">admin@fiscerra.com</code>
+          <button class="btn btn-outline btn-sm" type="button" data-copy="#qb-email">Copy email</button>
+        </div>
+        <a class="btn btn-primary" style="width:100%;text-align:center;margin-top:16px" href="https://qbo.intuit.com" target="_blank" rel="noopener">Sign in to QuickBooks ↗</a>
+      </div>
+      <div class="card" style="margin-top:20px">
+        <h3 style="font-size:1.1rem">Prefer to talk?</h3>
+        <p class="fine-print" style="margin-bottom:6px"><a href="tel:+12066063011">(206) 606-3011</a> &middot; <a href="mailto:admin@fiscerra.com">admin@fiscerra.com</a></p>
+        <a class="btn btn-primary" style="margin-top:10px;width:100%;text-align:center" href="https://api.leadconnectorhq.com/widget/booking/EI5MLD4AXqZCU7HxIXgl" data-booking>Book a free 30-min call ↗</a>
+      </div>
+    </aside>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#1f4d3f"/><rect x="18" y="16" width="28" height="6" rx="3" fill="#faf8f3"/><rect x="18" y="29" width="20" height="6" rx="3" fill="#faf8f3"/><rect x="18" y="16" width="6" height="32" rx="3" fill="#faf8f3"/><circle cx="44" cy="45" r="4.5" fill="#b8863b"/></svg><span class="brand-name">Fiscerra</span></a>
+        <p>Clear, accurate bookkeeping for small businesses in Washington state.</p>
+        <img class="qb-badge-img" src="images/quickbooks-proadvisor.png" alt="Intuit QuickBooks Certified ProAdvisor, Online" width="120" height="159">
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="https://api.leadconnectorhq.com/widget/booking/EI5MLD4AXqZCU7HxIXgl" data-booking>Book a free call</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get in touch</h4>
+        <ul>
+          <li><a href="mailto:admin@fiscerra.com">admin@fiscerra.com</a></li>
+          <li><a href="tel:+12066063011">(206) 606-3011</a></li>
+          <li>Bothell, Washington</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span data-year>2026</span> Fiscerra LLC. All rights reserved.</span>
+      <span>Bookkeeping services. Fiscerra is not a CPA firm and does not provide tax or legal advice.</span>
+    </div>
+  </div>
+</footer>
+<dialog class="booking-modal" id="booking-modal" aria-label="Book a free call">
+  <div class="booking-modal-bar">
+    <strong>Book a free call</strong>
+    <button type="button" class="booking-close" aria-label="Close">&times;</button>
+  </div>
+  <iframe title="Booking calendar" loading="lazy"></iframe>
+</dialog>
+<script src="js/main.js"></script>
+</body>
+</html>
