@@ -1,12 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.fiscerra.com/</loc></url>
-  <url><loc>https://www.fiscerra.com/services</loc></url>
-  <url><loc>https://www.fiscerra.com/about</loc></url>
-  <url><loc>https://www.fiscerra.com/pricing</loc></url>
-  <url><loc>https://www.fiscerra.com/contact</loc></url>
-  <url><loc>https://www.fiscerra.com/blog</loc></url>
-  <url><loc>https://www.fiscerra.com/blog/washington-small-business-recordkeeping</loc></url>
-  <url><loc>https://www.fiscerra.com/blog/signs-your-books-need-cleanup</loc></url>
-  <url><loc>https://www.fiscerra.com/blog/bookkeeping-vs-accounting</loc></url>
+  <url><loc>https://www.fiscerra.com/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://www.fiscerra.com/services</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://www.fiscerra.com/catch-up-bookkeeping</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://www.fiscerra.com/monthly-bookkeeping</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://www.fiscerra.com/quickbooks-setup</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://www.fiscerra.com/bookkeeping-service-area</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://www.fiscerra.com/about</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://www.fiscerra.com/pricing</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://www.fiscerra.com/contact</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://www.fiscerra.com/blog</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://www.fiscerra.com/blog/year-end-bookkeeping-checklist</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://www.fiscerra.com/blog/washington-bo-tax-bookkeeping</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://www.fiscerra.com/blog/invite-bookkeeper-quickbooks-online</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://www.fiscerra.com/blog/washington-small-business-recordkeeping</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://www.fiscerra.com/blog/signs-your-books-need-cleanup</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://www.fiscerra.com/blog/bookkeeping-vs-accounting</loc><lastmod>2026-11-09</lastmod></url>
 </urlset>
