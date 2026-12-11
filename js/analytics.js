@@ -11,7 +11,7 @@
  * No names, emails, phone numbers or messages are ever sent to these tools.
  */
 (function () {
-  var GA4_ID = '';
+  var GA4_ID = 'G-3JV08433GS';
   var META_PIXEL = '';
   var CLARITY_ID = '';
 
