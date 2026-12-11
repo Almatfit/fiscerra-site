@@ -27,7 +27,7 @@ if (form) {
 
   // Result of a no-JavaScript submit (the server redirects back here)
   const q = new URLSearchParams(location.search);
-  if (q.has('sent')) say(OK);
+  if (q.has('sent')) { say(OK); if (window.fTrack) fTrack('quote_submit'); }
   if (q.has('error')) say(FAIL, true);
 
   form.addEventListener('submit', async e => {
@@ -45,8 +45,10 @@ if (form) {
       });
       const data = await res.json().catch(() => ({}));
       if (res.ok && data.ok) {
+        const service = form.elements.service ? form.elements.service.value : '';
         form.reset();
         say(OK);
+        if (window.fTrack) fTrack('quote_submit', service ? { service } : {});
       } else if (res.status === 400) {
         say(data.message || 'Please check the form and try again.', true);
       } else {

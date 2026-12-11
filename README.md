@@ -51,3 +51,7 @@ If you'd rather not edit HTML by hand, ask Claude to add the post.
 - Your photo is in `images/almat-portrait.jpg` (cropped) and `images/almat-full.jpg` (full length), resized for the web with camera and location data removed.
 - The footer says Fiscerra is not a CPA firm. Washington restricts who can use "CPA" and similar titles, so keep the wording to "bookkeeping" until you're licensed.
 - Hosting: the folder can go to Vercel, Netlify, or Cloudflare Pages as it is (drag and drop, or connect a GitHub repo). Point fiscerra.com at it once you've bought the domain.
+
+## Analytics
+
+`js/analytics.js` loads Google Analytics 4, the Meta Pixel and (optionally) Microsoft Clarity. Paste each ID at the top of that file to turn it on; empty means off. Tracking only runs on fiscerra.com and skips Meta/Clarity when the browser sends Global Privacy Control. Conversion events: `generate_lead` / Lead (quote form sent), `book_appointment` / Schedule (call booked in the GoHighLevel calendar), `booking_open`, `phone_click` / Contact, `email_click` / Contact. The privacy policy is at `/privacy` (built by build.py).
