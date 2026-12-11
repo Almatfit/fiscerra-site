@@ -12,7 +12,7 @@
  */
 (function () {
   var GA4_ID = 'G-3JV08433GS';
-  var META_PIXEL = '';
+  var META_PIXEL = '2215716222672207';
   var CLARITY_ID = '';
 
   var live = /(^|\.)fiscerra\.com$/.test(location.hostname);
